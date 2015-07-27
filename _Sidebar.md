@@ -15,7 +15,7 @@
 * [Core Plugins in the Adapt Learning Framework](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework)
   * [Accordion](https://github.com/adaptlearning/adapt-contrib-accordion/wiki)
   * [Assessment](https://github.com/adaptlearning/adapt-contrib-assessment/wiki)  
-  * [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults/wiki)  
+  * Assessment Results 
     * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-assessmentResults/wiki)  
     * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-assessmentResults/wiki/Usage-and-Tips) 
     * [Source Code](https://github.com/adaptlearning/adapt-contrib-assessmentResults)     
