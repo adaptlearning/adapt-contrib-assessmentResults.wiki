@@ -22,6 +22,8 @@ With the [Adapt CLI](https://github.com/adaptlearning/adapt-cli) installed, run 
 
 ##Settings  
 
+**Important note: do not put the Assessment Results component in the same article as the assessment itself.**
+
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Assessment Results** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
 The relationship between **Assessment Results's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-blank/blob/master/properties.schema).
