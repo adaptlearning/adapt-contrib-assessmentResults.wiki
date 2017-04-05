@@ -1,13 +1,13 @@
-##Usage  
+## Usage  
 To Do: Add bullets describing situations **Assessment Results** is good at addressing. 
 
-###Layouts
+### Layouts
 Single or spanned (full width).
 
-###Mobile fall-back
+### Mobile fall-back
 If spanned, it will resize to a single width
 
-###Configuration in the Adapt Framework  
+### Configuration in the Adapt Framework  
 
 Below is a selection of code from *course.json*. We'll see how it controls the values displayed in the component. Please note that the texts assigned to `_comment` are meant to guide you; they are not used by the Adapt framework.
 
@@ -69,6 +69,6 @@ You can set as many `_bands` as you need, but each will have the same three attr
 
 In practice you can compose the feedback, then switch in the variables. For example, let's work with an assessment of 10 questions. We want learners who answer 6 to 8 question correctly to see this kind of feedback: "You answered correctly 7 out of 10 questions. That's 70%." We simply replace the data that can change from learner to learner with variables: "You answered correctly {{score}} out of {{maxScore}} questions. That's {{scoreAsPercent}}%." Two details are worth pointing out. First, notice that it was necessary to append `%` to `{{scoreAsPercent}}` since the variable presents the number exclusively. And secondly, you have the option of not replacing "10" with a variable. Once this course is published, the assessment will always have 10 questions. However, including it during course development can help since content is likely to change during this phase. With the variable in place, the feedback does not need to be rewritten when the number of questions is changed.  
  
-##Tips
+## Tips
 
 Here are some techniques for getting the most from **Assessment Results**:  
